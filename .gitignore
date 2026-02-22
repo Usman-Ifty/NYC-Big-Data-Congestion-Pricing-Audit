@@ -1,0 +1,19 @@
+# Data files
+data/raw/*.parquet
+data/*.db
+data/*.db.wal
+*.db
+*.db.wal
+
+# Python Environment
+.venv/
+__pycache__/
+*.pyc
+
+# Reports and temporary files
+reports/*.pdf
+.temp/
+
+# System files
+.DS_Store
+Thumbs.db

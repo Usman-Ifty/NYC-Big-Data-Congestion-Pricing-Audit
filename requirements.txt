@@ -1,0 +1,11 @@
+duckdb
+pandas
+streamlit
+polars
+requests
+beautifulsoup4
+plotly
+numpy
+statsmodels
+pydeck
+python-dateutil
